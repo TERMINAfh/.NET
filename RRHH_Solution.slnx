@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RRHH.BLL/RRHH.BLL.csproj" />
+  <Project Path="RRHH.DAL/RRHH.DAL.csproj" />
+  <Project Path="RRHH.Entities/RRHH.Entities.csproj" />
+  <Project Path="RRHH.WinForms/RRHH.WinForms.csproj" />
+</Solution>
